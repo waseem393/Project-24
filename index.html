@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>JobFinder Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>JobFinder Pro</h1>
+  </header>
+
+  <section class="search-section">
+    <input type="text" id="searchInput" placeholder="Search jobs...">
+    <select id="locationFilter">
+      <option value="">All Locations</option>
+      <option value="Remote">Remote</option>
+      <option value="New York">New York</option>
+      <option value="London">London</option>
+    </select>
+    <select id="typeFilter">
+      <option value="">All Types</option>
+      <option value="Full-Time">Full-Time</option>
+      <option value="Part-Time">Part-Time</option>
+      <option value="Internship">Internship</option>
+    </select>
+    <button onclick="filterJobs()">Search</button>
+  </section>
+
+  <section id="jobContainer"></section>
+
+  <section class="saved-section">
+    <h2>Saved Jobs</h2>
+    <div id="savedJobs"></div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
